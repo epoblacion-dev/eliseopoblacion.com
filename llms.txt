@@ -32,7 +32,7 @@ Web personal y currículum de Eliseo Población Fernández. Todo el contenido es
 - [Werop](https://eliseopoblacion.com/proyectos/werop/): qué es, qué problema resuelve, dónde usa la IA y el papel de Eliseo Población como cofundador.
 - [Chulair](https://eliseopoblacion.com/proyectos/chulair/): qué hace, cómo está construida y cómo dio origen a Werop.
 - [Hitos profesionales](https://eliseopoblacion.com/trayectoria/): la carrera en 15 hitos.
-- [Hitos de Werop y Chulair](https://eliseopoblacion.com/hitos/): 28 hitos de los dos proyectos, de marzo a noviembre de 2026, con la versión de la bitácora que respalda cada uno.
+- [Hitos de Werop y Chulair](https://eliseopoblacion.com/hitos/): 31 hitos de los dos proyectos, de marzo a diciembre de 2026, con la versión de la bitácora que respalda cada uno.
 
 ## Contacto
 
