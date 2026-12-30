@@ -1,6 +1,6 @@
 # Eliseo Población Fernández
 
-> Ingeniero informático español, con base en Madrid. Cofundador de Werop, fundador y CTO de Chulair y Head of DAM en El Corte Inglés. Más de 15 años dirigiendo plataformas de comercio electrónico en gran retail.
+> Ingeniero informático español, con base en Madrid. Dirige equipos de ingeniería, de la estrategia a la arquitectura. Cofundador de Werop, fundador y CTO de Chulair y Head of DAM en El Corte Inglés. Más de 15 años dirigiendo plataformas de comercio electrónico en gran retail.
 
 Web personal y currículum de Eliseo Población Fernández. Todo el contenido está en español.
 
@@ -11,7 +11,7 @@ Web personal y currículum de Eliseo Población Fernández. Todo el contenido es
 - Puesto actual: Head of DAM (Product & Platform Lead) en El Corte Inglés, desde noviembre de 2023. Responsable técnico y de producto de la plataforma DAM corporativa: 60 millones de activos digitales, todas las imágenes de producto de la web y un equipo de 14 ingenieros.
 - Logro principal en ese puesto: decidió y dirigió la sustitución de Adobe AEM por una plataforma propia orientada a eventos en Azure, hoy en producción.
 - Formación: Ingeniería Informática (Universidad Alfonso X el Sabio) y Máster en Auditoría y Seguridad Informática (Universidad Politécnica de Madrid).
-- Especialidades: dirección tecnológica, arquitectura de plataformas cloud (Azure, GCP), sistemas orientados a eventos (Kafka), comercio electrónico y retail, IA generativa y agentes de programación.
+- Especialidades: dirección de equipos de ingeniería, estrategia tecnológica, arquitectura de plataformas cloud (Azure, GCP), sistemas orientados a eventos (Kafka), comercio electrónico y retail, IA generativa y agentes de programación.
 
 ## Proyectos propios
 
